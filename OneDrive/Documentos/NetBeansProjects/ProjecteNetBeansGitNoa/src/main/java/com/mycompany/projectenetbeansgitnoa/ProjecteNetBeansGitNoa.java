@@ -11,6 +11,7 @@ package com.mycompany.projectenetbeansgitnoa;
 public class ProjecteNetBeansGitNoa {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Hola Noa!");
+
     }
 }
