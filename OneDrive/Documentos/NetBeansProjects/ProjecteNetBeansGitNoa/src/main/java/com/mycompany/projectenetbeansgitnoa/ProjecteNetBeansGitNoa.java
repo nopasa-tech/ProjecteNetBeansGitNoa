@@ -11,7 +11,8 @@ package com.mycompany.projectenetbeansgitnoa;
 public class ProjecteNetBeansGitNoa {
 
     public static void main(String[] args) {
-    System.out.println("Línia des de DEVELOP");
+    System.out.println("Holaa");
+
 
     }
 }
